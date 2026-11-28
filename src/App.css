@@ -1,0 +1,2416 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #1e3a5f;
+  color: #f1f1f1;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1600px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 550px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #315d85;
+  border-radius: 12px;
+
+  background-image: url("/images/minecraftthem.png");
+background-color: #080A0F;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+.hero::before {
+  content: none;
+}
+
+.hero::after {
+ display: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height: 68px;
+  margin: 0 12px;
+  padding: 0 24px;
+  background: #071c37;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid #245477;
+  border-bottom: 4px solid #163b5c;
+  border-radius: 5px;
+  position: relative;
+  z-index: 5;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.35);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.brand-icon {
+  font-size: 29px;
+}
+
+.cyan {
+  color: #19d5f4;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+
+ .nav-links a {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 9px;
+  padding: 22px 17px;
+  color: #e3eaf4;
+  border-bottom: 4px solid transparent;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  border-bottom-color: #4caf50;
+  color: #8ee66b;
+  transform: translateY(-2px);
+  text-shadow: 2px 2px 0 #24502c;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-btn {
+  border: 2px solid #188a3b;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #55d76b, #35b94f);
+  padding: 12px 24px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 9px;
+  font-weight: 400;
+  color: #06291a;
+  box-shadow: 0 4px 0 #176e35;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.12);
+  box-shadow: 0 7px 0 #176e35;
+}
+
+.login-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #176e35;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+  min-height: 355px;
+  display: flex;
+  align-items: center;
+  padding: 35px 5%;
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.hero-text {
+  width: 60%;
+  max-width: 650px;
+}
+
+.hero-logo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.hero-logo > span {
+  font-size: 76px;
+  filter: drop-shadow(5px 7px 2px #071c37);
+}
+
+.hero-logo h1 {
+  font-size: clamp(38px, 6vw, 76px);
+  font-weight: 1000;
+  letter-spacing: -4px;
+  text-shadow: 4px 5px 0 #071c37;
+}
+
+.hero-logo h1 span {
+  color: #4caf50;
+}
+
+.hero-text h2 {
+  font-size: clamp(19px, 2.4vw, 27px);
+  line-height: 1.35;
+  margin-bottom: 12px;
+  text-shadow: 2px 2px 3px #071c37;
+}
+
+.hero-text p {
+  max-width: 410px;
+  color: #e3efff;
+  line-height: 1.55;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  background: linear-gradient(180deg, #55d76b, #35b94f);
+  color: #06291a;
+  border: 2px solid #188a3b;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow: 0 5px 0 #176e35;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.12);
+  box-shadow: 0 8px 0 #176e35;
+}
+
+.primary-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #176e35;
+}
+
+/* DECORATIVE ATOMS */
+
+.hero-visual {
+  position: absolute;
+  right: 7%;
+  top: 65px;
+  width: 38%;
+  height: 290px;
+}
+
+.floating-atom {
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border: 5px solid rgba(0,0,0,.3);
+  border-radius: 12px;
+  box-shadow: 5px 7px 0 rgba(0,0,0,.4);
+  font-size: 22px;
+  font-weight: 900;
+  animation: float 3s ease-in-out infinite alternate;
+}
+
+.atom-blue {
+  background: #168be8;
+  top: 20px;
+  right: 5%;
+}
+
+.atom-red {
+  background: #ef4444;
+  top: 125px;
+  right: 20%;
+  animation-delay: .4s;
+}
+
+.atom-green {
+  background: #4caf50;
+  top: 160px;
+  right: 1%;
+  animation-delay: .8s;
+}
+
+.atom-white {
+  background: #dce9f6;
+  color: #24344a;
+  top: 190px;
+  right: 30%;
+}
+
+.atom-purple {
+  background: #a142e8;
+  top: 85px;
+  right: 45%;
+  animation-delay: .2s;
+}
+
+.visual-caption {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d5edff;
+  font-size: 12px;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-13px); }
+}
+
+/* FEATURES */
+
+.feature-strip {
+  position: relative;
+  z-index: 3;
+  margin: 0 20px 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(4, 23, 42, .92);
+  border: 1px solid rgba(75, 161, 207, .35);
+  border-radius: 8px;
+  padding: 17px 0;
+}
+
+.feature-item {
+  text-align: center;
+  padding: 5px 18px;
+  border-right: 1px solid #245a7c;
+}
+
+.feature-item:last-child {
+  border: none;
+}
+
+.feature-icon {
+  color: #16c9f1;
+  margin-bottom: 8px;
+}
+
+.feature-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.feature-item h3 {
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.feature-item p {
+  color: #b9d0e9;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.dashboard-card {
+  background: #071f3b;
+  border: 1px solid #24577c;
+  border-radius: 9px;
+  padding: 23px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.16);
+  min-width: 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  color: #22c8ed;
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  font-weight: 800;
+}
+
+.section-heading h2,
+.dashboard-card h2 {
+  font-size: 22px;
+  margin: 6px 0;
+}
+
+.section-heading p,
+.dashboard-card > p {
+  color: #a9c5e2;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.heading-icon {
+  color: #27c7f0;
+}
+
+/* MOLECULE BUILDER PREVIEW */
+
+.molecule-content {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.molecule-library {
+  grid-column: auto;
+  min-width: 0;
+}
+
+.element-list {
+  background: #0c2b4c;
+  border: 1px solid #24577c;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+.element-list h3,
+.molecule-workspace h3 {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.element-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.element-symbol {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 900;
+  color: white;
+  border-radius: 4px;
+}
+
+/* METALS - GREEN */
+.element-li, .element-na, .element-k,
+.element-mg, .element-ca, .element-al,
+.element-fe, .element-cu, .element-zn,
+.element-ag, .element-au, .element-hg,
+.element-sn, .element-pb, .element-ni,
+.element-co, .element-cr, .element-mn {
+  background: #4A9B70;
+}
+
+/* NONMETALS - BLUE */
+.element-h, .element-c, .element-n,
+.element-o, .element-p, .element-s,
+.element-se, .element-f, .element-cl,
+.element-br {
+  background: #3988D5;
+}
+
+/* NOBLE GASES - PURPLE */
+.element-he, .element-ne, .element-ar,
+.element-kr, .element-xe {
+  background: #9860D5;
+}
+
+/* METALLOIDS - GOLD */
+.element-b, .element-si,
+.element-ge, .element-as {
+  background: #D39A37;
+}
+
+.molecule-workspace {
+  background: #0a2b4d;
+  border: 1px solid #24577c;
+  border-radius: 7px;
+  padding: 14px;
+  grid-column: 1 / -1;
+}
+
+.workspace-top,
+.workspace-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.status {
+  font-size: 10px;
+  color: #4ed5ff;
+  background: #123c64;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+.molecule-grid {
+  height: 210px;
+  position: relative;
+  overflow: hidden;
+  background-color: #082542;
+  background-image:
+    linear-gradient(#16446a 1px, transparent 1px),
+    linear-gradient(90deg, #16446a 1px, transparent 1px);
+  background-size: 25px 25px;
+  border: 1px solid #24577c;
+  border-radius: 5px;
+}
+
+.molecule-atom {
+  position: absolute;
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 4px solid rgba(0,0,0,.25);
+  border-radius: 9px;
+  font-weight: 900;
+  box-shadow: 3px 4px 0 rgba(0,0,0,.4);
+}
+
+.oxygen {
+  background: #ed4646;
+  left: calc(50% - 21px);
+  top: 40%;
+}
+
+.hydrogen {
+  background: #dce9f6;
+  color: #24344a;
+}
+
+.hydrogen-one {
+  left: 27%;
+  top: 64%;
+}
+
+.hydrogen-two {
+  right: 27%;
+  top: 64%;
+}
+
+.molecule-bond {
+  position: absolute;
+  height: 9px;
+  width: 90px;
+  background: #788b9c;
+  border: 2px solid #43596e;
+  left: calc(50% - 45px);
+  top: 58%;
+}
+
+.bond-two {
+  transform: rotate(40deg);
+}
+
+.bond-three {
+  transform: rotate(-40deg);
+}
+
+.workspace-bottom {
+  padding-top: 12px;
+  font-size: 12px;
+  color: #c4d7ed;
+}
+
+.small-btn {
+  padding: 8px 13px;
+  font-size: 11px;
+}
+
+/* LEARN SECTION */
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.lesson-card {
+  padding: 17px;
+  border: 1px solid #24577c;
+  background: linear-gradient(135deg, #102f50, #09223d);
+  border-radius: 7px;
+}
+
+.lesson-icon {
+  font-size: 28px;
+}
+
+.lesson-card h3 {
+  font-size: 14px;
+  margin: 10px 0 6px;
+}
+
+.lesson-card p {
+  font-size: 11px;
+  color: #a9c5e2;
+  line-height: 1.5;
+  min-height: 34px;
+}
+
+.lesson-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  color: #40d4f5;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* CHALLENGES AND PROGRESS */
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.trophy-icon {
+  color: #f4d03f;
+  margin: 15px 0 5px;
+}
+
+.challenge-preview {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 14px;
+  background: #0b2c4e;
+  border: 1px solid #24577c;
+  border-radius: 7px;
+  margin: 16px 0;
+}
+
+.challenge-molecule {
+  background: #102f50;
+  padding: 18px 24px;
+  font-size: 35px;
+  border-radius: 6px;
+}
+
+.challenge-preview h3 {
+  font-size: 14px;
+}
+
+.challenge-preview p {
+  color: #a9c5e2;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.stars {
+  color: #f4d03f;
+  margin-top: 5px;
+  letter-spacing: 2px;
+}
+
+.level-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+.level-row span {
+  color: #a9c5e2;
+}
+
+.progress-track {
+  height: 13px;
+  border-radius: 4px;
+  background: #1d4265;
+  margin: 10px 0 25px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, #2baf50, #61df74);
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.achievement-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  background: #0b2c4e;
+  border: 1px solid #24577c;
+  border-radius: 7px;
+  padding: 16px 5px;
+}
+
+.achievement-grid svg {
+  color: #f4d03f;
+  width: 30px;
+  height: 30px;
+}
+
+.achievement-grid strong {
+  font-size: 11px;
+}
+
+.achievement-grid small {
+  color: #a9c5e2;
+  font-size: 10px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  padding: 30px 15px;
+  background: #071c37;
+  border-radius: 8px;
+}
+
+footer .brand {
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+footer p,
+footer > span {
+  color: #9db9d4;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .hero-visual {
+    right: 2%;
+    opacity: .7;
+  }
+
+  .main-content,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 8px;
+  }
+
+  .navbar {
+    padding: 0 12px;
+    margin: 0;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+
+  .login-btn {
+    padding: 8px 12px;
+  }
+
+  .hero-content {
+    padding: 35px 20px;
+    min-height: 370px;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-logo {
+    gap: 8px;
+  }
+
+  .hero-logo > span {
+    font-size: 45px;
+  }
+
+  .hero-logo h1 {
+    font-size: 36px;
+    letter-spacing: -2px;
+  }
+
+  .hero-visual {
+    opacity: .25;
+    width: 100%;
+    right: 0;
+  }
+
+  .feature-strip {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 8px 10px;
+  }
+
+  .feature-item {
+    padding: 15px 8px;
+  }
+
+  .feature-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .feature-item:nth-child(1),
+  .feature-item:nth-child(2) {
+    border-bottom: 1px solid #245a7c;
+  }
+
+  .dashboard-card {
+    padding: 15px;
+  }
+
+  .molecule-content {
+    grid-template-columns: 95px 1fr;
+    gap: 8px;
+  }
+
+  .element-list {
+    padding: 8px;
+  }
+
+  .element-row {
+    font-size: 10px;
+  }
+
+  .molecule-grid {
+    height: 170px;
+  }
+
+  .workspace-bottom {
+    flex-wrap: wrap;
+  }
+
+  .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-grid {
+    gap: 5px;
+  }
+}
+.hero-logo h1 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 38px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.6;
+  letter-spacing: 0;
+  text-shadow:
+    4px 4px 0 #24502c,
+    6px 6px 0 #102d1b;
+}
+
+.hero-logo h1 span {
+  color: #8ee66b;
+}
+/* Minecraft-inspired feature cards */
+
+.feature-strip {
+  background: rgba(5, 25, 45, 0.95);
+  border: 2px solid #245477;
+  border-radius: 12px;
+  padding: 22px 10px;
+}
+
+.feature-item {
+  padding: 20px 15px;
+  transition: all 0.25s ease;
+  border-right: 1px solid #245477;
+}
+
+.feature-item:last-child {
+  border-right: none;
+}
+
+.feature-item:hover {
+  background: rgba(75, 190, 100, 0.12);
+  transform: translateY(-5px);
+  box-shadow: inset 0 -4px 0 #4caf50;
+}
+
+.feature-icon {
+  color: #16c9ed;
+  margin-bottom: 12px;
+}
+
+.feature-item h3 {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.feature-item p {
+  color: #b9d2e5;
+  font-size: 13px;
+  line-height: 1.5;
+}
+/* Minecraft-style Molecule Builder section */
+
+#build.dashboard-card {
+  background: linear-gradient(145deg, #0b2948, #07182d);
+  border: 2px solid #2875a5;
+  border-radius: 6px;
+  box-shadow:
+    0 5px 0 #123653,
+    0 10px 20px rgba(0, 0, 0, 0.25);
+  padding: 30px;
+}
+
+#build .section-heading h2 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+#build .section-heading p {
+  color: #b9d2e5;
+}
+/* MINECRAFT-STYLE MOLECULE CRAFTING TABLE */
+
+.minecraft-workspace {
+  background: #102b45;
+  border: 3px solid #38658a;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 6px 0 #092039;
+}
+
+.crafting-hint {
+  color: #a9c5d9;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.crafting-table {
+  background: #704b2b;
+  border: 5px solid #3e291b;
+  padding: 12px;
+  box-shadow:
+    inset 0 0 0 3px #a87945,
+    0 5px 0 #281b13;
+}
+
+.crafting-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 65px);
+  grid-template-rows: repeat(6, 65px);
+  gap: 7px;
+  width: fit-content;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.crafting-slot {
+  aspect-ratio: 1;
+  background: #263e50;
+  border: 3px solid #52728a;
+  box-shadow: inset 3px 3px 0 #172d40;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-slot {
+  background: #344b5b;
+}
+
+.crafting-slot .molecule-atom {
+  width: 48px;
+  height: 48px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 13px;
+  font-weight: 400;
+  border: 3px solid rgba(0, 0, 0, 0.3);
+  box-shadow: inset -4px -4px 0 rgba(0, 0, 0, 0.18);
+}
+
+.crafting-slot .oxygen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #e34e4e;
+  color: white;
+  visibility: visible;
+  opacity: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.crafting-slot .hydrogen {
+  background: #e8edf2;
+  color: #26384a;
+}
+
+@media (max-width: 600px) {
+  .minecraft-workspace {
+    padding: 12px;
+  }
+
+  .crafting-slot .molecule-atom {
+    width: 36px;
+    height: 36px;
+    font-size: 10px;
+  }
+}
+.crafting-slot .molecule-atom {
+  position: static !important;
+  top: auto;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  transform: none;
+  margin: 0;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.workspace-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.clear-btn {
+  background: #344b5b;
+  color: #ffffff;
+  border: 3px solid #52728a;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #172d40;
+}
+
+.clear-btn:hover {
+  background: #45647a;
+}
+
+.clear-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #172d40;
+}
+
+@media (max-width: 600px) {
+  .workspace-actions {
+    flex-wrap: wrap;
+  }
+}
+.workspace-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.score-display {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #294b35;
+  color: #a8f078;
+  border: 2px solid #6b9e4d;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 3px 0 #172d25;
+}
+
+.score-display svg {
+  color: #f5d76e;
+}
+
+@media (max-width: 600px) {
+  .workspace-info {
+    gap: 8px;
+  }
+
+  .score-display {
+    font-size: 9px;
+    padding: 6px 9px;
+  }
+}
+/* Completed Molecules Panel */
+.completed-panel {
+  width: 100%;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 2px solid #38658a;
+}
+
+.completed-panel h3 {
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.completed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.completed-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: #102b45;
+  border: 1px solid #38658a;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.completed-status {
+  color: #55e68a;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.locked-status {
+  color: #a9c5d9;
+  white-space: nowrap;
+}
+/* ELEMENT CATEGORY TABS */
+.element-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.category-button {
+  background: #102f4d;
+  color: #c5d9eb;
+  border: 2px solid #24577c;
+  padding: 9px 12px;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.category-button:hover {
+  background: #1b466b;
+  border-color: #65a9d6;
+  color: white;
+}
+
+.category-button.active {
+  background: #24577c;
+  border-color: #8ee66b;
+  color: white;
+  box-shadow: 0 0 8px rgba(142, 230, 107, 0.25);
+}
+/* CATEGORY TAB COLORS */
+
+/* Metals */
+.category-button.category-metals {
+  border-color: #4A9B70;
+  color: #8bd5aa;
+}
+.category-button.category-metals.active {
+  background: #4A9B70;
+  color: white;
+}
+
+/* Nonmetals */
+.category-button.category-nonmetals {
+  border-color: #3988D5;
+  color: #85bfff;
+}
+.category-button.category-nonmetals.active {
+  background: #3988D5;
+  color: white;
+}
+
+/* Noble Gases */
+.category-button.category-noble-gases {
+  border-color: #9860D5;
+  color: #c7a1f5;
+}
+.category-button.category-noble-gases.active {
+  background: #9860D5;
+  color: white;
+}
+
+/* Metalloids */
+.category-button.category-metalloids {
+  border-color: #D39A37;
+  color: #f1c46f;
+}
+.category-button.category-metalloids.active {
+  background: #D39A37;
+  color: white;
+}
+
+/* All Elements */
+.category-button.category-all {
+  border-color: #8da3b8;
+  color: #c5d9eb;
+}
+.category-button.category-all.active {
+  background: #536b82;
+  color: white;
+}
+/* ELEMENT INFORMATION PANEL */
+.element-info-panel {
+  background: #071f3b;
+  border: 2px solid #24577c;
+  border-radius: 9px;
+  padding: 14px;
+  margin: 10px 0;
+  color: #eaf4ff;
+  width: 100%;
+  max-width: 360px;
+  height: fit-content;
+  align-self: start;
+}
+
+.element-info-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.element-info-header h3 {
+  margin: 0 0 5px;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.element-info-header p {
+  margin: 0;
+  color: #8ee66b;
+  font-size: 13px;
+}
+
+.element-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.element-info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #102f4d;
+  border: 1px solid #24577c;
+  border-radius: 5px;
+  padding: 9px;
+}
+
+.element-info-item span {
+  color: #9fc3df;
+  font-size: 12px;
+}
+
+.element-info-item strong {
+  color: #8ee66b;
+  font-size: 13px;
+  text-align: right;
+}
+/* SCROLLABLE ELEMENT LIST */
+.element-scroll-list {
+  max-height: 280px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 6px;
+  margin-top: 12px;
+}
+
+.element-scroll-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.element-scroll-list::-webkit-scrollbar-track {
+  background: #071f3b;
+  border-radius: 5px;
+}
+
+.element-scroll-list::-webkit-scrollbar-thumb {
+  background: #3988D5;
+  border-radius: 5px;
+}
+
+.element-scroll-list::-webkit-scrollbar-thumb:hover {
+  background: #65a9d6;
+}
+/* TOP NAVIGATION LAYOUT */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #071f3b;
+}
+
+/* TOP BAR */
+.sidebar {
+  width: 100%;
+  min-height: auto;
+  padding: 15px 30px;
+  box-sizing: border-box;
+  background: #061a30;
+  border-bottom: 2px solid #24577c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* BRAND */
+.sidebar .brand {
+  font-size: 23px;
+  font-weight: bold;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* NAVIGATION LINKS */
+.sidebar-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sidebar-nav button {
+  padding: 12px 18px;
+  background: transparent;
+  color: #c5d9eb;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sidebar-nav button:hover {
+  color: #8ee66b;
+  border-bottom-color: #4caf50;
+}
+
+/* MAIN CONTENT */
+.app-main {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+@media (max-width: 750px) {
+  .sidebar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sidebar-nav {
+    justify-content: flex-start;
+  }
+}
+.sidebar-nav button.active {
+  color: #8ee66b;
+  border-bottom: 3px solid #4caf50;
+  background: #102f4d;
+}
+/* BUILD SECTION LAYOUT */
+.molecule-content {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.molecule-main-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+}
+
+.molecule-library {
+  grid-column: auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.molecule-workspace {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.element-scroll-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  max-height: 260px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 5px;
+  margin-top: 12px;
+}
+
+/* ELEMENT INFORMATION */
+.element-info-panel {
+  grid-area: info;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  height: fit-content;
+  align-self: start;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 16px;
+}
+
+/* ELEMENT DETAILS */
+.element-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+/* MOLECULE WORKSPACE */
+.molecule-workspace {
+  grid-area: workspace;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .molecule-content {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "elements"
+      "info"
+      "workspace";
+  }
+}
+/* SMALLER MOLECULE CRAFTING TABLE */
+.molecule-workspace {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.crafting-grid {
+  max-width: 330px;
+  margin: 15px auto;
+  gap: 8px;
+}
+
+.crafting-slot {
+  min-height: 75px;
+}
+.molecule-library {
+  background: #071f3b;
+  border: 1px solid #24577c;
+  border-radius: 9px;
+  padding: 18px;
+  max-height: 650px;
+  overflow-y: auto;
+}
+
+.molecule-library h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.molecule-library p {
+  color: #a9c5dc;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.molecule-library-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.molecule-library-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px;
+  background: #102e4d;
+  border: 1px solid #24577c;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+}
+
+.molecule-library-item span {
+  color: #8ee66b;
+  font-size: 12px;
+}
+
+.molecule-library-item.active {
+  border: 2px solid #8ee66b;
+  background: #183e55;
+}
+.molecule-main-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.5fr);
+  gap: 18px;
+  align-items: start;
+  grid-column: 2;
+}
+.molecule-model-panel {
+  grid-column: 1 / -1;
+  width: 100%;
+  background: #102b45;
+  border: 3px solid #38658a;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 6px 0 #092039;
+}
+.model-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.model-display {
+  min-height: 220px;
+  background: #071f3b;
+  border: 1px solid #24577c;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* ============================================================
+   CHEMCRAFTER LAYOUT FIXES — authoritative builder layout
+   ============================================================ */
+.molecule-content {
+  display: grid;
+  grid-template-columns: minmax(190px, 220px) minmax(210px, 260px) minmax(0, 1fr);
+  grid-template-areas: "elements library workspace" "info library workspace" "viewer viewer viewer";
+  align-items: start;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+}
+.molecule-content > .element-list { grid-area: elements; min-width: 0; }
+.molecule-content > .element-info-panel { grid-area: info; min-width: 0; }
+.molecule-main-layout { display: contents; }
+.molecule-main-layout > .molecule-library {
+  grid-area: library; min-width: 0; width: 100%; max-width: none;
+  max-height: 680px; overflow-y: auto;
+}
+.molecule-main-layout > .molecule-workspace {
+  grid-area: workspace; min-width: 0; width: 100%; max-width: none;
+  margin: 0; box-sizing: border-box;
+}
+.molecule-content > .molecule-model-panel { grid-area: viewer; min-width: 0; width: 100%; }
+.element-row {
+  width: 100%; padding: 5px 6px; border: 1px solid transparent;
+  background: transparent; color: #eaf4ff; text-align: left; border-radius: 5px;
+}
+.element-row.selected { background: #173e59; border-color: #8ee66b; }
+.crafting-grid {
+  display: grid; grid-template-columns: repeat(10, minmax(0, 1fr));
+  width: min(100%, 520px); max-width: 520px; margin: 15px auto; gap: 6px;
+}
+.crafting-slot {
+  aspect-ratio: 1 / 1; min-width: 0; min-height: 0; padding: 0;
+  display: grid; place-items: center;
+}
+.crafting-slot .molecule-atom {
+  position: static; width: min(100%, 34px); height: min(100%, 34px);
+  border-radius: 6px; font-size: 11px;
+}
+.molecule-workspace { max-width: none; padding: 14px; }
+.molecule-library-list { max-height: 570px; overflow-y: auto; }
+.molecule-model-panel { margin-top: 16px; }
+.model-display { min-height: 260px; display: grid; place-items: center; overflow: hidden; }
+.model-visual {
+  position: relative; width: min(100%, 520px); min-height: 205px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 12px; padding: 28px;
+}
+.model-node {
+  width: 48px; height: 48px; display: grid; place-items: center;
+  border-radius: 50%; border: 3px solid rgba(255,255,255,.35);
+  color: #fff; font-weight: 900; font-size: 13px;
+  box-shadow: 0 5px 12px rgba(0,0,0,.35);
+}
+.model-h { background: #e8edf4; color: #1b2a3a; }
+.model-c { background: #424b57; }
+.model-n { background: #347bd1; }
+.model-o { background: #df4d4d; }
+.model-s { background: #d5ad32; color: #18202b; }
+.model-cl, .model-f { background: #43a66c; }
+.model-visual-3d .model-node {
+  transform: perspective(400px) translateZ(calc(var(--node-index) * 2px)) rotateY(18deg);
+  box-shadow: 7px 9px 0 rgba(0,0,0,.22), 0 12px 18px rgba(0,0,0,.35);
+}
+.model-caption { color: #a9c5dc; font-size: 11px; text-align: center; padding: 0 12px 12px; }
+@media (max-width: 1050px) {
+  .molecule-content { grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+    grid-template-areas: "elements library" "info library" "workspace workspace" "viewer viewer"; }
+}
+@media (max-width: 700px) {
+  .molecule-content { grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "elements" "info" "library" "workspace" "viewer"; }
+  .molecule-library-list { max-height: 360px; }
+  .workspace-top, .workspace-bottom { flex-wrap: wrap; }
+  .crafting-grid { gap: 4px; }
+}
+
+
+/* EXPANDABLE CRAFTING TABLE: compact 6x6 by default, 10x10 on demand */
+.workspace-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.table-expand-btn {
+  border: 1px solid #4c86ad;
+  background: #173e59;
+  color: #eaf4ff;
+  border-radius: 6px;
+  padding: 7px 11px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.table-expand-btn:hover:not(:disabled) {
+  background: #24577c;
+}
+
+.table-expand-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.crafting-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  width: min(100%, 390px);
+  max-width: 390px;
+  margin: 15px auto;
+  gap: 7px;
+}
+
+.crafting-grid.expanded {
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  width: min(100%, 520px);
+  max-width: 520px;
+}
+
+.crafting-grid .crafting-slot {
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+}
+
+@media (max-width: 700px) {
+  .crafting-grid { width: min(100%, 390px); }
+  .crafting-grid.expanded { width: 100%; }
+}
+
+/* ============================================================
+   FINAL CHEMCRAFTER INTERFACE: restrained Minecraft styling
+   ============================================================ */
+body {
+  background: #07182b;
+  color: #eaf3fb;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 14px 18px 28px;
+  background: transparent;
+}
+
+.topbar {
+  position: sticky;
+  top: 8px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  min-height: 68px;
+  padding: 10px 20px;
+  background: rgba(5, 23, 42, 0.97);
+  border: 1px solid #285273;
+  border-bottom: 3px solid #1b4667;
+  border-radius: 7px;
+  box-shadow: 0 5px 0 rgba(0,0,0,.22);
+  backdrop-filter: blur(10px);
+}
+
+.topbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #f2f7fb;
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: -.7px;
+}
+
+.topbar-brand-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #4c88ad;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #245d83, #12334f);
+  color: #a8e6ff;
+  font-size: 20px;
+  box-shadow: inset 0 -3px 0 rgba(0,0,0,.2);
+}
+
+.topbar-brand-accent { color: #69c8e8; }
+
+.topbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.topbar-links button {
+  padding: 11px 13px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: #b9cddd;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+
+.topbar-links button:hover {
+  color: #eaf8ff;
+  background: #102f49;
+  border-color: #285273;
+}
+
+.topbar-links button.active {
+  color: #b7ecff;
+  background: #123c59;
+  border-color: #397da3;
+  box-shadow: inset 0 -2px 0 #62b8d9;
+}
+
+.topbar-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  color: #86a9bf;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: #69c58c;
+  box-shadow: 0 0 8px rgba(105,197,140,.5);
+}
+
+.app-main {
+  padding: 22px 0 0;
+}
+
+/* The builder keeps the planned order: elements + info, library, table, viewer. */
+.molecule-content {
+  grid-template-columns: minmax(185px, 215px) minmax(205px, 250px) minmax(0, 1fr);
+  grid-template-areas: "elements library workspace" "info library workspace" "viewer viewer viewer";
+  gap: 15px;
+}
+
+.element-list,
+.element-info-panel,
+.molecule-library,
+.molecule-workspace,
+.molecule-model-panel {
+  border-radius: 8px;
+  border-color: #285777;
+  box-shadow: 0 4px 0 rgba(0,0,0,.16);
+}
+
+.element-list,
+.element-info-panel,
+.molecule-library,
+.molecule-workspace {
+  background: #0b2239;
+}
+
+.element-info-panel {
+  margin-top: 0;
+}
+
+.molecule-library { max-height: 650px; }
+.molecule-library-list { max-height: 550px; }
+
+.completed-panel {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #285777;
+}
+
+.completed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 170px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 2px 6px 2px 0;
+}
+
+.completed-item {
+  min-height: 32px;
+  padding: 6px 9px;
+  border: 1px solid #254d6b;
+  border-radius: 5px;
+  background: #102d47;
+  font-size: 11px;
+}
+
+/* 2D / 3D molecular viewer */
+.molecule-model-panel {
+  margin-top: 0;
+  padding: 18px 20px 14px;
+  background: #0b2239;
+  border: 1px solid #285777;
+}
+
+.model-heading {
+  align-items: center;
+  margin-bottom: 13px;
+}
+
+.model-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #70b9d7;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.model-heading h3 {
+  color: #f0f7fc;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.model-heading p {
+  color: #9bb8cb;
+  font-size: 12px;
+}
+
+.model-heading p span { color: #4c91b4; padding: 0 4px; }
+
+.model-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid #2a5878;
+  border-radius: 6px;
+  background: #071a2d;
+}
+
+.model-switch button {
+  min-width: 58px;
+  padding: 8px 13px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: #a9c2d3;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.model-switch button.active {
+  border-color: #36799d;
+  background: #174565;
+  color: #e5f7ff;
+}
+
+.model-display {
+  display: grid;
+  min-height: 270px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #244d6a;
+  border-radius: 7px;
+  background-color: #071a2d;
+  background-image:
+    linear-gradient(rgba(89,143,174,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(89,143,174,.045) 1px, transparent 1px),
+    radial-gradient(ellipse at center, rgba(28,76,105,.32), transparent 68%);
+  background-size: 22px 22px, 22px 22px, auto;
+}
+
+.molecule-stage {
+  position: relative;
+  display: grid;
+  width: min(100%, 570px);
+  min-height: 260px;
+  place-items: center;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.molecule-stage.drag-enabled { cursor: grab; touch-action: none; }
+.molecule-stage.drag-enabled:active { cursor: grabbing; }
+
+.molecule-svg {
+  width: min(100%, 480px);
+  height: 250px;
+  overflow: visible;
+}
+
+.molecule-rotation {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform .16s ease-out;
+}
+
+.drag-enabled .molecule-rotation { transition: none; }
+
+.molecule-svg-3d .molecule-bond {
+  stroke: #b4d0df;
+  stroke-width: 7;
+  stroke-linecap: round;
+  filter: drop-shadow(2px 4px 2px rgba(0,0,0,.55));
+}
+
+.molecule-bond {
+  stroke: #a9c7d8;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.molecule-atom-node circle:first-child {
+  stroke: rgba(235,247,255,.72);
+  stroke-width: 2;
+  filter: drop-shadow(0 4px 5px rgba(0,0,0,.32));
+}
+
+.atom-highlight { fill: rgba(255,255,255,.34); stroke: none; }
+.atom-label { fill: #fff; font-size: 13px; font-weight: 900; pointer-events: none; }
+.atom-label.dark-label { fill: #17283a; }
+
+.is-3d .molecule-stage {
+  background: radial-gradient(ellipse at center, rgba(47,105,137,.12), transparent 65%);
+}
+
+.drag-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  color: #78a9c4;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.model-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.model-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  color: #bdd0dd;
+  font-size: 11px;
+}
+
+.model-legend span:not(.geometry-label) { display: inline-flex; align-items: center; gap: 5px; }
+.model-legend i { display: inline-block; width: 10px; height: 10px; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; }
+.geometry-label { color: #75b8d4; }
+
+.model-controls { display: inline-flex; gap: 5px; flex: 0 0 auto; }
+.model-controls button {
+  min-width: 30px;
+  padding: 5px 9px;
+  border: 1px solid #315f7e;
+  border-radius: 4px;
+  background: #12334d;
+  color: #d9edf8;
+  font-size: 11px;
+  font-weight: 800;
+}
+.model-controls button:hover { background: #1b4b6d; }
+
+.composition-preview {
+  width: min(100%, 620px);
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.composition-blocks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.composition-block {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px 8px 8px;
+  border: 1px solid #315f7e;
+  border-radius: 5px;
+  background: #102d47;
+  color: #d9edf8;
+  font-size: 12px;
+}
+
+.composition-symbol {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 2px solid rgba(255,255,255,.38);
+  border-radius: 4px;
+  font-weight: 900;
+}
+
+.composition-preview p,
+.model-note {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #9fb9ca;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.model-note { margin-top: 9px; text-align: right; }
+
+@media (max-width: 1050px) {
+  .topbar { flex-wrap: wrap; }
+  .topbar-links { order: 3; width: 100%; }
+  .topbar-status { margin-left: auto; }
+  .molecule-content {
+    grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+    grid-template-areas: "elements library" "info library" "workspace workspace" "viewer viewer";
+  }
+}
+
+@media (max-width: 700px) {
+  .app-layout { padding: 8px 9px 20px; }
+  .topbar { position: static; padding: 10px 12px; gap: 8px; }
+  .topbar-brand { font-size: 18px; }
+  .topbar-status { font-size: 8px; }
+  .topbar-links { justify-content: flex-start; gap: 2px; }
+  .topbar-links button { padding: 9px 10px; font-size: 12px; }
+  .app-main { padding-top: 14px; }
+  .molecule-content {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "elements" "info" "library" "workspace" "viewer";
+  }
+  .molecule-library { max-height: none; }
+  .molecule-library-list { max-height: 300px; }
+  .model-heading, .model-footer { align-items: flex-start; flex-direction: column; }
+  .model-display { min-height: 230px; }
+  .molecule-stage { min-height: 220px; }
+  .molecule-svg { height: 215px; }
+  .model-note { text-align: left; }
+}
+
+
+/* Complete library coverage: visual atom-composition previews for entries without verified bond templates */
+.composition-preview { width: min(100%, 650px); padding: 10px 16px 18px; text-align: center; }
+.composition-stage { position: relative; width: 100%; min-height: 220px; display: grid; place-items: center; overflow: hidden; }
+.composition-svg { width: min(100%, 520px); height: 220px; overflow: visible; }
+.composition-svg g { transform-box: fill-box; transform-origin: center; transition: transform .16s ease-out; }
+.composition-preview-3d .composition-svg g { filter: drop-shadow(3px 5px 3px rgba(0,0,0,.35)); }
+.composition-atom circle:first-child { stroke: rgba(235,247,255,.72); stroke-width: 1.5; filter: drop-shadow(0 3px 4px rgba(0,0,0,.3)); }
+.composition-blocks { margin: 8px 0 12px; gap: 8px; }
+.composition-preview p { margin: 0 auto; max-width: 560px; }
+.model-note { margin-top: 0; text-align: left; }
+
+
+/* ==========================================================
+   CHEMCRAFTER FINAL THEME — PURPLE VOXEL CHEMISTRY LAB
+   Palette: #8662BF #64209C #6D3098 #7F3FB2 #2A242B #080A0F
+   ========================================================== */
+
+:root {
+  --cc-bg: #080A0F;
+  --cc-panel: #2A242B;
+  --cc-purple: #8662BF;
+  --cc-deep: #64209C;
+  --cc-mid: #6D3098;
+  --cc-bright: #7F3FB2;
+  --cc-text: #F4EFFA;
+  --cc-muted: #C7B9D4;
+}
+
+html, body { background: var(--cc-bg); color: var(--cc-text); }
+body { font-family: "Inter", "Segoe UI", sans-serif; }
+.app-layout { background: transparent; }
+.app-main { color: var(--cc-text); }
+
+/* Home hero uses the image the user placed in public/images. */
+.hero {
+  background-image:
+    linear-gradient(90deg, rgba(8,10,15,.88), rgba(8,10,15,.40)),
+    url("/images/minecraftthem.png");
+  background-size: cover;
+  background-position: center;
+  border: 2px solid var(--cc-bright);
+  border-radius: 6px;
+}
+.hero::before {
+  background: linear-gradient(180deg, transparent 42%, rgba(8,10,15,.68));
+}
+.hero-logo h1, .hero-text h2, #build .section-heading h2,
+.dashboard-card h2, .lesson-card h3, .challenge-card h2,
+.progress-card h2 {
+  font-family: "Press Start 2P", "Courier New", monospace;
+}
+.hero-logo h1 { color: #fff; text-shadow: 3px 3px 0 var(--cc-deep), 5px 5px 0 #080A0F; }
+.hero-logo h1 span { color: #C7A8F0; }
+.hero-text h2 { font-size: clamp(16px, 2vw, 23px); line-height: 1.9; }
+.hero-text p, .feature-item p, .section-heading p { color: var(--cc-muted); }
+.primary-btn {
+  background: linear-gradient(180deg, var(--cc-purple), var(--cc-deep));
+  border: 2px solid #B79AE0;
+  border-radius: 3px;
+  box-shadow: 0 4px 0 #3B155C;
+  color: #fff;
+}
+.primary-btn:hover { background: var(--cc-bright); }
+
+.topbar {
+  background: rgba(8,10,15,.97);
+  border: 2px solid var(--cc-bright);
+  border-bottom: 4px solid var(--cc-deep);
+  border-radius: 4px;
+}
+.topbar-brand { color: #fff; font-family: "Press Start 2P", "Courier New", monospace; font-size: 12px; letter-spacing: 0; }
+.topbar-brand-icon { background: var(--cc-deep); border: 2px solid var(--cc-purple); color: #fff; border-radius: 2px; }
+.topbar-brand-accent { color: #C7A8F0; }
+.topbar-links button { color: var(--cc-muted); border-radius: 2px; }
+.topbar-links button:hover, .topbar-links button.active {
+  background: rgba(100,32,156,.28); border-color: var(--cc-purple); color: #fff;
+  box-shadow: inset 0 -3px 0 var(--cc-bright);
+}
+.topbar-status { color: #BCA7D3; }
+.status-dot { background: var(--cc-purple); box-shadow: 0 0 8px rgba(134,98,191,.7); }
+
+.dashboard-card, #build.dashboard-card, .element-info-panel,
+.element-list, .molecule-library, .molecule-workspace,
+.molecule-model-panel, .feature-strip, .lesson-card,
+.challenge-card, .progress-card {
+  background: var(--cc-panel);
+  border-color: var(--cc-mid);
+  color: var(--cc-text);
+  border-radius: 4px;
+}
+#build.dashboard-card {
+  background: linear-gradient(145deg, #2A242B, #17131B);
+  border: 2px solid var(--cc-bright);
+  box-shadow: 0 5px 0 #3D1C58, 0 10px 20px rgba(0,0,0,.28);
+}
+#build .section-heading h2 { color: #fff; font-size: 15px; line-height: 1.9; }
+.eyebrow { color: #C7A8F0; }
+.heading-icon, .feature-icon { color: var(--cc-purple); }
+.feature-strip { background: rgba(42,36,43,.96); border: 2px solid var(--cc-mid); }
+.feature-item { border-color: #594365; }
+.feature-item:hover { background: rgba(100,32,156,.20); box-shadow: inset 0 -4px 0 var(--cc-bright); }
+.feature-item h3 { color: #fff; }
+
+/* Element tiles are consistently square in the element list and info card. */
+.element-row { color: var(--cc-text); border-radius: 2px; }
+.element-row.selected { background: rgba(100,32,156,.28); border-color: var(--cc-purple); outline-color: var(--cc-purple) !important; }
+.element-symbol {
+  width: 42px; height: 42px; min-width: 42px; aspect-ratio: 1 / 1;
+  display: inline-grid; place-items: center; flex: 0 0 42px;
+  border-radius: 2px; border: 2px solid rgba(255,255,255,.24);
+  box-shadow: inset -3px -3px 0 rgba(0,0,0,.20), 2px 2px 0 rgba(0,0,0,.30);
+  font-family: "Press Start 2P", "Courier New", monospace;
+  font-size: 10px; line-height: 1; color: #fff;
+}
+.element-info-header .element-symbol { width: 52px; height: 52px; min-width: 52px; flex-basis: 52px; font-size: 12px; }
+.element-li, .element-na, .element-k, .element-mg, .element-ca, .element-al,
+.element-fe, .element-cu, .element-zn, .element-ag, .element-au, .element-hg,
+.element-sn, .element-pb, .element-ni, .element-co, .element-cr, .element-mn { background: #7c5eab; }
+.element-h, .element-c, .element-n, .element-o, .element-p, .element-s,
+.element-se, .element-f, .element-cl, .element-br { background: #7319bd; }
+.element-he, .element-ne, .element-ar, .element-kr, .element-xe { background: #390b5b; }
+.element-b, .element-si, .element-ge, .element-as { background: #2b0a46; }
+
+.element-categories { gap: 6px; }
+.category-button {
+  background: #190e24; border: 2px solid var(--cc-mid); color: #DCCBEA;
+  border-radius: 2px;
+}
+.category-button:hover, .category-button.active {
+  background: var(--cc-deep); border-color: #B99BE0; color: #fff;
+  box-shadow: 0 2px 0 #5b3081c5;
+}
+.category-button.category-metals, .category-button.category-nonmetals,
+.category-button.category-noble-gases, .category-button.category-metalloids,
+.category-button.category-all { border-color: var(--cc-purple); color: #E6D9F4; }
+.category-button.category-metals.active, .category-button.category-nonmetals.active,
+.category-button.category-noble-gases.active, .category-button.category-metalloids.active,
+.category-button.category-all.active { background: var(--cc-deep); color: #fff; }
+.element-info-panel { border: 2px solid var(--cc-mid); }
+.element-info-item, .molecule-library-item, .completed-item {
+  background: #17131B; border-color: #594365; color: var(--cc-text); border-radius: 3px;
+}
+.element-info-header p, .element-info-item strong { color: #C7A8F0; }
+.element-info-item span, .molecule-library > p { color: var(--cc-muted); }
+.element-scroll-list::-webkit-scrollbar-track { background: #17131B; }
+.element-scroll-list::-webkit-scrollbar-thumb { background: var(--cc-purple); }
+
+.molecule-workspace, .minecraft-workspace {
+  background: #211B25; border: 3px solid var(--cc-bright); box-shadow: 0 6px 0 #3D1C58;
+}
+.status { background: #3B155C; color: #F1E7FA; }
+.score-display { background: #3B155C; color: #F4E9FF; border-color: var(--cc-purple); box-shadow: 0 3px 0 #241033; }
+.score-display svg { color: #E5CFFF; }
+.crafting-table { background: #6c4d83; border-color: #291B34; box-shadow: inset 0 0 0 3px #8662BF, 0 5px 0 #17101D; }
+.crafting-slot { background: #291d31; border: 2px solid #6D5A79; box-shadow: inset 3px 3px 0 #17131B; }
+.empty-slot { background: #372545; }
+.crafting-slot .molecule-atom {
+  width: min(100%, 34px); height: min(100%, 34px); min-width: 0;
+  aspect-ratio: 1 / 1; border-radius: 2px; padding: 0;
+  font-family: "Press Start 2P", "Courier New", monospace;
+  font-size: 9px; line-height: 1; border: 2px solid rgba(255,255,255,.25);
+  box-shadow: inset -3px -3px 0 rgba(0,0,0,.22), 2px 2px 0 rgba(0,0,0,.25);
+}
+.crafting-slot .element-li, .crafting-slot .element-na, .crafting-slot .element-k,
+.crafting-slot .element-mg, .crafting-slot .element-ca, .crafting-slot .element-al,
+.crafting-slot .element-fe, .crafting-slot .element-cu, .crafting-slot .element-zn,
+.crafting-slot .element-ag, .crafting-slot .element-au, .crafting-slot .element-hg,
+.crafting-slot .element-sn, .crafting-slot .element-pb, .crafting-slot .element-ni,
+.crafting-slot .element-co, .crafting-slot .element-cr, .crafting-slot .element-mn { background: #8662BF; }
+.crafting-slot .element-h, .crafting-slot .element-c, .crafting-slot .element-n,
+.crafting-slot .element-o, .crafting-slot .element-p, .crafting-slot .element-s,
+.crafting-slot .element-se, .crafting-slot .element-f, .crafting-slot .element-cl,
+.crafting-slot .element-br { background: #64209C; }
+.crafting-slot .element-he, .crafting-slot .element-ne, .crafting-slot .element-ar,
+.crafting-slot .element-kr, .crafting-slot .element-xe { background: #6D3098; }
+.crafting-slot .element-b, .crafting-slot .element-si, .crafting-slot .element-ge,
+.crafting-slot .element-as { background: #7F3FB2; }
+.clear-btn, .table-expand-btn, .model-controls button {
+  background: #302638; border: 2px solid var(--cc-purple); color: #F4EFFA;
+  border-radius: 2px; box-shadow: 0 3px 0 #17101D;
+}
+.clear-btn:hover, .table-expand-btn:hover, .model-controls button:hover { background: var(--cc-deep); }
+.molecule-library-item.active { background: rgba(100,32,156,.35); border-color: var(--cc-purple); }
+.completed-panel { border-color: var(--cc-mid); }
+.completed-status { color: #D2B8F2; }
+.locked-status { color: #A99AB5; }
+.molecule-model-panel { background: var(--cc-panel); border: 2px solid var(--cc-mid); }
+.model-note { color: var(--cc-muted); }
+
+/* Minecraft-inspired achievement toast: pixel frame, compact and dismissible. */
+.minecraft-toast {
+  position: fixed; top: 92px; right: 28px; z-index: 1000;
+  display: flex; align-items: center; gap: 12px;
+  width: min(390px, calc(100vw - 32px)); padding: 14px 14px;
+  background: linear-gradient(145deg, rgba(42,36,43,.98), rgba(18,13,23,.99));
+  border: 3px solid var(--cc-purple); border-radius: 2px;
+  box-shadow: 0 5px 0 #3B155C, 0 12px 28px rgba(0,0,0,.5);
+  animation: toast-pop .28s steps(4, end);
+}
+.minecraft-toast.success { border-color: #B99BE0; }
+.minecraft-toast.warning { border-color: #A77BCE; }
+.toast-icon {
+  display: grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px;
+  background: var(--cc-deep); border: 2px solid var(--cc-purple); color: #fff;
+  font: 20px "Press Start 2P", monospace; box-shadow: inset -3px -3px 0 rgba(0,0,0,.22);
+}
+.toast-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.toast-copy strong { color: #E5D4F8; font: 10px/1.7 "Press Start 2P", "Courier New", monospace; }
+.toast-copy span { color: #F4EFFA; font-size: 12px; line-height: 1.45; }
+.toast-close { align-self: flex-start; margin-left: auto; border: 0; background: transparent; color: #D8C5EA; font-size: 22px; line-height: 1; }
+@keyframes toast-pop { from { opacity: 0; transform: translateY(-12px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+/* Small pixel accents; keep long scientific copy in a readable sans-serif. */
+.section-heading h2, .completed-panel h3, .element-list h3,
+.molecule-library h3, .molecule-workspace h3, .model-header h3 {
+  font-family: "Press Start 2P", "Courier New", monospace;
+  font-size: 11px; line-height: 1.8; color: #F8F3FC;
+}
+.element-row > span:last-child, .molecule-library-item,
+.element-info-item, .completed-item, .crafting-hint { font-family: "Inter", "Segoe UI", sans-serif; }
+
+@media (max-width: 600px) {
+  .minecraft-toast { top: 84px; right: 16px; }
+  .element-symbol { width: 38px; height: 38px; min-width: 38px; flex-basis: 38px; font-size: 9px; }
+  .element-info-header .element-symbol { width: 48px; height: 48px; min-width: 48px; flex-basis: 48px; }
+  .crafting-slot .molecule-atom { width: min(100%, 30px); height: min(100%, 30px); font-size: 8px; }
+  .hero-text h2 { font-size: 14px; }
+}
+/* CHEMCRAFTER HOMEPAGE BACKGROUND */
+section.hero#home {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 10, 15, 0.78) 0%,
+      rgba(67, 23, 103, 0.651) 55%,
+      rgba(8, 10, 15, 0.35) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(8, 10, 15, 0.10),
+      rgba(8, 10, 15, 0.55)
+    ),
+    url("/images/minecrafttheme.png") center center / cover no-repeat !important;
+
+  background-color: #080A0F;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 550px;
+}
